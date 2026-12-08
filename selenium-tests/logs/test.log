@@ -1,0 +1,16 @@
+2026-12-08 17:44:36 INFO  com.taskflow.base.BaseTest - === Starting TaskFlow STQA Test Suite ===
+2026-12-08 17:44:40 INFO  com.taskflow.base.BaseTest - Opened URL: http://localhost:3000
+2026-12-08 17:44:40 INFO  com.taskflow.base.BaseTest - Testing invalid login credentials
+2026-12-08 17:44:41 INFO  com.taskflow.base.BaseTest - Testing valid login credentials
+2026-12-08 17:44:42 INFO  com.taskflow.base.BaseTest - PASSED: TC01_UserLoginAuthentication
+2026-12-08 17:44:43 INFO  com.taskflow.base.BaseTest - Opened URL: http://localhost:3000
+2026-12-08 17:44:44 INFO  com.taskflow.base.BaseTest - PASSED: TC02_CreateNewTask
+2026-12-08 17:44:46 INFO  com.taskflow.base.BaseTest - Opened URL: http://localhost:3000
+2026-12-08 17:44:48 INFO  com.taskflow.base.BaseTest - PASSED: TC03_SearchAndFilterTasks
+2026-12-08 17:44:48 INFO  com.taskflow.base.BaseTest - Opened URL: http://localhost:3000
+2026-12-08 17:44:49 INFO  com.taskflow.base.BaseTest - PASSED: TC04_UpdateTaskStatusWorkflow
+2026-12-08 17:44:52 INFO  com.taskflow.base.BaseTest - Opened URL: http://localhost:3000
+2026-12-08 17:44:54 INFO  com.taskflow.base.BaseTest - PASSED: TC05_EditAndDeleteTask
+2026-12-08 17:44:58 INFO  com.taskflow.base.BaseTest - Opened URL: http://localhost:3000
+2026-12-08 17:44:59 INFO  com.taskflow.base.BaseTest - PASSED: TC06_FormValidationAndLogoutCheck
+2026-12-08 17:44:59 INFO  com.taskflow.base.BaseTest - === Extent Report generated at reports/ExtentReport.html ===

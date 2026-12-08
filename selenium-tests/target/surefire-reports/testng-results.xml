@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-08T17:44:36 IST" name="TaskFlow STQA Capstone Suite" finished-at="2026-12-08T17:44:59 IST" duration-ms="22246">
+    <groups>
+    </groups>
+    <test started-at="2026-12-08T17:44:36 IST" name="Selenium POM 6 Scenarios" finished-at="2026-12-08T17:44:59 IST" duration-ms="22246">
+      <class name="com.taskflow.tests.TaskFlowTests">
+        <test-method is-config="true" signature="startReport()[pri:0, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:36 IST" name="startReport" finished-at="2026-12-08T17:44:36 IST" duration-ms="94" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startReport -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:37 IST" name="setup" finished-at="2026-12-08T17:44:40 IST" duration-ms="3839" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TC01_UserLoginAuthentication()[pri:1, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:40 IST" name="TC01_UserLoginAuthentication" finished-at="2026-12-08T17:44:42 IST" duration-ms="1406" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC01_UserLoginAuthentication -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:42 IST" name="tearDown" finished-at="2026-12-08T17:44:42 IST" duration-ms="257" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC01_UserLoginAuthentication status=SUCCESS method=TaskFlowTests.TC01_UserLoginAuthentication()[pri:1, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:42 IST" name="setup" finished-at="2026-12-08T17:44:43 IST" duration-ms="1083" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TC02_CreateNewTask()[pri:2, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:43 IST" name="TC02_CreateNewTask" finished-at="2026-12-08T17:44:44 IST" duration-ms="1038" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC02_CreateNewTask -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:44 IST" name="tearDown" finished-at="2026-12-08T17:44:44 IST" duration-ms="323" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC02_CreateNewTask status=SUCCESS method=TaskFlowTests.TC02_CreateNewTask()[pri:2, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:44 IST" name="setup" finished-at="2026-12-08T17:44:46 IST" duration-ms="1618" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TC03_SearchAndFilterTasks()[pri:3, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:46 IST" name="TC03_SearchAndFilterTasks" finished-at="2026-12-08T17:44:47 IST" duration-ms="1370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC03_SearchAndFilterTasks -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:47 IST" name="tearDown" finished-at="2026-12-08T17:44:48 IST" duration-ms="163" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC03_SearchAndFilterTasks status=SUCCESS method=TaskFlowTests.TC03_SearchAndFilterTasks()[pri:3, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:48 IST" name="setup" finished-at="2026-12-08T17:44:48 IST" duration-ms="751" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TC04_UpdateTaskStatusWorkflow()[pri:4, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:48 IST" name="TC04_UpdateTaskStatusWorkflow" finished-at="2026-12-08T17:44:49 IST" duration-ms="911" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC04_UpdateTaskStatusWorkflow -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:49 IST" name="tearDown" finished-at="2026-12-08T17:44:50 IST" duration-ms="409" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC04_UpdateTaskStatusWorkflow status=SUCCESS method=TaskFlowTests.TC04_UpdateTaskStatusWorkflow()[pri:4, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:50 IST" name="setup" finished-at="2026-12-08T17:44:52 IST" duration-ms="2350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TC05_EditAndDeleteTask()[pri:5, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:52 IST" name="TC05_EditAndDeleteTask" finished-at="2026-12-08T17:44:54 IST" duration-ms="2201" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC05_EditAndDeleteTask -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:54 IST" name="tearDown" finished-at="2026-12-08T17:44:54 IST" duration-ms="248" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC05_EditAndDeleteTask status=SUCCESS method=TaskFlowTests.TC05_EditAndDeleteTask()[pri:5, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:54 IST" name="setup" finished-at="2026-12-08T17:44:58 IST" duration-ms="3114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TC06_FormValidationAndLogoutCheck()[pri:6, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:58 IST" name="TC06_FormValidationAndLogoutCheck" finished-at="2026-12-08T17:44:58 IST" duration-ms="805" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC06_FormValidationAndLogoutCheck -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:58 IST" name="tearDown" finished-at="2026-12-08T17:44:59 IST" duration-ms="330" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC06_FormValidationAndLogoutCheck status=SUCCESS method=TaskFlowTests.TC06_FormValidationAndLogoutCheck()[pri:6, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="flushReport()[pri:0, instance:com.taskflow.tests.TaskFlowTests@30b6ffe0]" started-at="2026-12-08T17:44:59 IST" name="flushReport" finished-at="2026-12-08T17:44:59 IST" duration-ms="155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushReport -->
+      </class> <!-- com.taskflow.tests.TaskFlowTests -->
+    </test> <!-- Selenium POM 6 Scenarios -->
+  </suite> <!-- TaskFlow STQA Capstone Suite -->
+</testng-results>
